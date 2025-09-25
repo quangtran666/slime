@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "name": "C#: DungeonSlime",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/DungeonSlime/DungeonSlime.csproj",
+            "launchConfigurationId": "TargetFramework=;DungeonSlime"
+        }
+    ]
+}
